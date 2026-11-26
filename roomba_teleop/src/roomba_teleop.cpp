@@ -31,7 +31,7 @@ class roomba_teleop : public rclcpp::Node
         roomba_teleop() : Node("roomba_teleop")
         {   
             // Declaro parámetros configurables
-            linear_speed_ = this->declare_parameter("linear_speed", 10.0);
+            linear_speed_ = this->declare_parameter("linear_speed", 2.0);
             angular_speed_ = this->declare_parameter("angular_speed", 2.0);
 
             // Creo el publicador para las ruedas

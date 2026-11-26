@@ -94,7 +94,7 @@ def generate_launch_description():
         output='screen'
     )
 
-    twist_mux = Node(
+    twist_mux_node = Node(
         package='twist_mux',
         executable='twist_mux',
         parameters=[
@@ -113,5 +113,6 @@ def generate_launch_description():
         clock_bridge,
         rviz_node,
         server_node,
-        client_node
+        client_node,
+        twist_mux_node
     ])
